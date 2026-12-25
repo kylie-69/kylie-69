@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050509,45:171321,100:343047&text=KYLIE&fontColor=F4F0F7&fontSize=78&fontAlignY=39&desc=A%20DIGITAL%20ART%20GALLERY&descSize=14&descAlignY=63&descColor=C9BED8" />
+<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/gallery-banner.svg" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=14&duration=2800&pause=900&color=D8C7E8&center=true&vCenter=true&width=520&lines=Somewhere+between+logic+and+imagination.;Making+space+for+curiosity.;Learning.+Creating.+Becoming." />
 
