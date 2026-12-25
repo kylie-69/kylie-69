@@ -1,86 +1,76 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020403,35:07110A,70:12351B,100:39FF14&text=KYLIE-69&fontColor=E7FFE9&fontSize=62&fontAlignY=42&desc=UNDERGROUND%20NODE%20%2F%2F%20NO%20IDENTITY%20FOUND&descAlignY=68&descColor=8CFF9B" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:171717,45:4A3828,100:C49A54&text=KYLIE-69&fontColor=FFF0D0&fontSize=58&fontAlignY=40&desc=PERSONAL%20WEB%20ARCHIVE%20%2F%2F%20EST.%20UNKNOWN&descAlignY=68&descColor=F4D9A8" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=1800&pause=650&color=39FF14&center=true&vCenter=true&width=650&lines=%24+initializing+shadow_node...;%24+loading+curiosity.exe;%24+access_granted;%24+stay+off+the+radar." alt="Terminal typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=16&duration=2800&pause=900&color=C49A54&center=true&vCenter=true&width=600&lines=Welcome%2C+internet+traveller.;You+have+entered+the+archive.;Best+viewed+with+curiosity.;Please+sign+the+guestbook...+just+kidding." alt="Retro welcome message" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/NETWORK-ENCRYPTED-39FF14?style=flat-square&labelColor=050806" />
-<img src="https://img.shields.io/badge/IDENTITY-REDACTED-39FF14?style=flat-square&labelColor=050806" />
-<img src="https://img.shields.io/badge/STATUS-ONLINE-39FF14?style=flat-square&labelColor=050806" />
+<img src="https://img.shields.io/badge/WEB_VERSION-1.0-FFF0D0?style=flat-square&labelColor=4A3828" />
+<img src="https://img.shields.io/badge/UNDER_CONSTRUCTION-YES-C49A54?style=flat-square&labelColor=4A3828" />
+<img src="https://img.shields.io/badge/COOKIES-ACCEPTED-FFF0D0?style=flat-square&labelColor=4A3828" />
 
 </div>
 
 ---
 
-## 01 / ACCESS_TERMINAL
-
-~~~bash
-┌──(guest㉿shadow-node)-[~]
-└─$ whoami
-
-  unknown operator
-  independent learner
-  curious by default
-
-┌──(guest㉿shadow-node)-[~]
-└─$ cat /etc/objectives
-
-  [01] explore systems
-  [02] write strange things
-  [03] break assumptions
-  [04] learn something new
-~~~
-
-## 02 / SIGNAL_INTERCEPT
-
-> Not here to make noise. Here to figure things out.
->
-> A private corner for code, experiments, late-night ideas, and the occasional beautiful bug.
-
 <div align="center">
 
-| CHANNEL | CURRENT STATE |
+### ✦ YOU ARE VISITOR No. 000069 ✦
+
+[ HOME ] &nbsp; [ ARCHIVE ] &nbsp; [ LINKS ] &nbsp; [ ABOUT ]
+
+</div>
+
+## 📼 Welcome to my corner of the old web
+
+A small internet attic for code, curiosity, experiments, and things worth keeping.
+
+No algorithm. No rush. Just a page on the internet.
+
+## 🗂️ The archive
+
+| DIRECTORY | CONTENTS |
 |:--|:--|
-| learning | always_on |
-| experiments | running |
-| curiosity | unlimited |
-| identity | classified |
+| /experiments | Things I'm trying out |
+| /code | Small builds and curious ideas |
+| /notes | Things worth remembering |
+| /future | Files not created yet... |
 
-</div>
-
-## 03 / TOOLKIT
+## 💾 Tools currently on the desk
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,java,linux,git,github&theme=dark" alt="Toolkit" />
+<img src="https://skillicons.dev/icons?i=python,cpp,java,git,github,linux&theme=light" alt="Tools and technologies" />
 </div>
 
-## 04 / LIVE_FEED
+## 🖥️ Archive activity
 
 <div align="center">
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=kylie-69&show_icons=true&hide_border=true&bg_color=050806&title_color=39FF14&text_color=C9E8CE&icon_color=39FF14" alt="GitHub stats" />
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylie-69&layout=compact&hide_border=true&bg_color=050806&title_color=39FF14&text_color=C9E8CE" alt="Language stats" />
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=kylie-69&show_icons=true&hide_border=true&bg_color=171717&title_color=E0B66F&text_color=F4E8D2&icon_color=C49A54" alt="GitHub stats" />
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylie-69&layout=compact&hide_border=true&bg_color=171717&title_color=E0B66F&text_color=F4E8D2" alt="Language stats" />
 </div>
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=kylie-69&hide_border=true&background=050806&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=C9E8CE&currStreakNum=E7FFE9&sideNums=E7FFE9&dates=7C9B82" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=kylie-69&hide_border=true&background=171717&ring=E0B66F&fire=C49A54&currStreakLabel=E0B66F&sideLabels=F4E8D2&currStreakNum=FFF0D0&sideNums=FFF0D0&dates=BCA98A" alt="Contribution streak" />
 </div>
 
 ---
 
 <div align="center">
 
-~~~text
-CONNECTION: STABLE
-TRACE:      NOT FOUND
-SESSION:    ONGOING
-~~~
+<pre>
+ ______________________________________
+|                                      |
+|  THANK YOU FOR VISITING              |
+|                                      |
+|  [ PREV ]  [ HOME ]  [ NEXT ]        |
+|______________________________________|
+</pre>
 
-**THINK DEEP. BUILD QUIETLY.**
+**KEEP THE WEB WEIRD.**
 
-<sub>the interesting stuff happens below the surface.</sub>
+<sub>Made of pixels, curiosity, and a little nostalgia.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=55&section=footer&color=0:39FF14,50:12351B,100:020403" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:171717,50:4A3828,100:C49A54" width="100%" />
 
 </div>
