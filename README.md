@@ -14,25 +14,25 @@
 
 <table>
 <tr>
-<td width="58%" valign="middle">
+<td width="56%" valign="middle">
 
-### ✳ THE ARTIST BEHIND THE CODE
+### ✳ THE ARTIST
 
 # Hi, I'm Kylie.
 
-A curious learner drawn to programming, problem-solving, and the creative side of technology.
+A curious mind exploring the space between technology, creativity, and code.
 
-I enjoy exploring how things work, experimenting with ideas, and turning what I learn into something real.
+I enjoy learning how things work, experimenting with ideas, and turning what I learn into small things that exist beyond my imagination.
 
-**IN THE STUDIO**  
-learning · building · debugging · discovering
+**CURRENT EXHIBIT**  
+curiosity / code / continuous learning
 
 </td>
-<td width="42%" align="center">
+<td width="44%" align="center">
 
 <img width="100%" src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=900&q=85" />
 
-<sub>01 — A STUDY OF CURIOSITY</sub>
+<sub>01 — A STUDY OF THE UNKNOWN</sub>
 
 </td>
 </tr>
@@ -40,26 +40,26 @@ learning · building · debugging · discovering
 
 ---
 
-## ✳ THE CREATIVE CODE EXHIBITION
+## ✳ THE EXHIBITION
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/artwork-code.svg" />
+<img width="100%" src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=85" />
 
-**02 — CODE AS CREATION**
+**02 — COLOUR IN MOTION**
 
-<sub>Ideas become experiments. Experiments become things.</sub>
+<sub>Exploring ideas, patterns, and the unexpected.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/artwork-systems.svg" />
+<img width="100%" src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=85" />
 
-**03 — SYSTEMS &amp; CONNECTIONS**
+**03 — THE CREATIVE PROCESS**
 
-<sub>Finding patterns, solving problems, connecting the pieces.</sub>
+<sub>Every experiment is a step towards something new.</sub>
 
 </td>
 </tr>
@@ -73,42 +73,15 @@ learning · building · debugging · discovering
 
 <img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css,mysql,git,github,vscode,linux&theme=dark" />
 
-<sub>LANGUAGES · WEB · DATABASES · DEVELOPER TOOLS</sub>
+<sub>TOOLS FOR TURNING THOUGHTS INTO THINGS</sub>
 
 </div>
 
 ---
 
-## ✳ SELECTED WORKS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 04 — THE PROJECT WALL
-
-**A collection in progress.**
-
-New experiments and builds will be added here as they are published.
-
-<a href="https://github.com/kylie-69?tab=repositories">EXPLORE REPOSITORIES ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/artwork-code.svg" />
-
-<sub>THE NEXT EXHIBIT IS TAKING SHAPE</sub>
-
-</td>
-</tr>
-</table>
-
----
+## ✳ THE DIGITAL CANVAS
 
 <div align="center">
-
-## ✳ THE DIGITAL CANVAS
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=kylie-69&show_icons=true&hide_border=true&bg_color=0B0A10&title_color=D8C7E8&text_color=E4DDEA&icon_color=BBA4D1" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylie-69&layout=compact&hide_border=true&bg_color=0B0A10&title_color=D8C7E8&text_color=E4DDEA" />
