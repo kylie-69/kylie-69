@@ -1,75 +1,86 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:071923,50:123B52,100:8BCB45&text=KYLIE-69&fontColor=E8FAFF&fontSize=58&fontAlignY=42&desc=SIGNAL%20LAB%20%2F%2F%20PERSONAL%20BUILD%20SPACE&descAlignY=70&descColor=D5F5A5" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020403,35:07110A,70:12351B,100:39FF14&text=KYLIE-69&fontColor=E7FFE9&fontSize=62&fontAlignY=42&desc=UNDERGROUND%20NODE%20%2F%2F%20NO%20IDENTITY%20FOUND&descAlignY=68&descColor=8CFF9B" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=15&duration=2400&pause=800&color=8BCB45&center=true&vCenter=true&width=550&lines=BOOTING+UP...;IDEAS+IN+%E2%86%92+EXPERIMENTS+OUT;CURRENTLY+UNDER+CONSTRUCTION;STAY+CURIOUS." alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=1800&pause=650&color=39FF14&center=true&vCenter=true&width=650&lines=%24+initializing+shadow_node...;%24+loading+curiosity.exe;%24+access_granted;%24+stay+off+the+radar." alt="Terminal typing animation" />
 
 <br/>
 
-![BUILD](https://img.shields.io/badge/BUILD-IN_PROGRESS-8BCB45?style=for-the-badge&labelColor=071923)
-![VIBE](https://img.shields.io/badge/VIBE-UNDEFINED-35B8D0?style=for-the-badge&labelColor=071923)
+<img src="https://img.shields.io/badge/NETWORK-ENCRYPTED-39FF14?style=flat-square&labelColor=050806" />
+<img src="https://img.shields.io/badge/IDENTITY-REDACTED-39FF14?style=flat-square&labelColor=050806" />
+<img src="https://img.shields.io/badge/STATUS-ONLINE-39FF14?style=flat-square&labelColor=050806" />
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## 01 / ACCESS_TERMINAL
 
-### A / ABOUT THIS SPACE
+~~~bash
+┌──(guest㉿shadow-node)-[~]
+└─$ whoami
 
-A little corner of the internet for experiments, code, and whatever sparks curiosity.
+  unknown operator
+  independent learner
+  curious by default
 
-**Operating principles**
-- Make it work.
-- Find out why it works.
-- Break it. Learn. Rebuild.
-- Repeat.
+┌──(guest㉿shadow-node)-[~]
+└─$ cat /etc/objectives
 
-</td>
-<td width="50%" valign="top">
-
-### B / SYSTEM READOUT
-
-~~~text
-IDENTITY    : kylie-69
-STATUS      : exploring
-MODE        : hands-on
-CURIOSITY   : 100%
-LIMITS      : TBD
-NEXT MOVE   : loading...
+  [01] explore systems
+  [02] write strange things
+  [03] break assumptions
+  [04] learn something new
 ~~~
 
-</td>
-</tr>
-</table>
+## 02 / SIGNAL_INTERCEPT
 
-### C / THE WORKBENCH
+> Not here to make noise. Here to figure things out.
+>
+> A private corner for code, experiments, late-night ideas, and the occasional beautiful bug.
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,git,github,linux&theme=dark" alt="Tools and technologies" />
+
+| CHANNEL | CURRENT STATE |
+|:--|:--|
+| learning | always_on |
+| experiments | running |
+| curiosity | unlimited |
+| identity | classified |
+
 </div>
 
-### D / ACTIVITY TELEMETRY
+## 03 / TOOLKIT
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=kylie-69&show_icons=true&hide_border=true&bg_color=071923&title_color=8BCB45&text_color=D6EDF2&icon_color=35B8D0&ring_color=8BCB45" alt="GitHub statistics" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylie-69&layout=compact&hide_border=true&bg_color=071923&title_color=8BCB45&text_color=D6EDF2" alt="Most used languages" />
+<img src="https://skillicons.dev/icons?i=python,cpp,java,linux,git,github&theme=dark" alt="Toolkit" />
+</div>
+
+## 04 / LIVE_FEED
+
+<div align="center">
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=kylie-69&show_icons=true&hide_border=true&bg_color=050806&title_color=39FF14&text_color=C9E8CE&icon_color=39FF14" alt="GitHub stats" />
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylie-69&layout=compact&hide_border=true&bg_color=050806&title_color=39FF14&text_color=C9E8CE" alt="Language stats" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=kylie-69&hide_border=true&background=071923&ring=8BCB45&fire=35B8D0&currStreakLabel=8BCB45&sideLabels=D6EDF2&currStreakNum=E8FAFF&sideNums=E8FAFF&dates=8AAAB4" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=kylie-69&hide_border=true&background=050806&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=C9E8CE&currStreakNum=E7FFE9&sideNums=E7FFE9&dates=7C9B82" alt="Contribution streak" />
 </div>
 
 ---
 
 <div align="center">
 
-**MAKE. TEST. ITERATE.**
+~~~text
+CONNECTION: STABLE
+TRACE:      NOT FOUND
+SESSION:    ONGOING
+~~~
 
-<sub>this space is always a work in progress.</sub>
+**THINK DEEP. BUILD QUIETLY.**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=75&section=footer&color=0:8BCB45,50:123B52,100:071923" width="100%" />
+<sub>the interesting stuff happens below the surface.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=55&section=footer&color=0:39FF14,50:12351B,100:020403" width="100%" />
 
 </div>
