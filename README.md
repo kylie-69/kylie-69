@@ -2,11 +2,11 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/gallery-banner.svg" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=14&duration=2800&pause=900&color=D8C7E8&center=true&vCenter=true&width=520&lines=Code+is+my+creative+medium.;Turning+curiosity+into+projects.;Learning.+Building.+Becoming." />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=14&duration=2800&pause=900&color=D8C7E8&center=true&vCenter=true&width=520&lines=Somewhere+between+logic+and+imagination.;Making+space+for+curiosity.;Learning.+Creating.+Becoming." />
 
 <br/><br/>
 
-<a href="https://github.com/kylie-69"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-kylie--69-171321?style=for-the-badge&logo=github&logoColor=F4F0F7" /></a>
+<a href="https://github.com/kylie-69"><img src="https://img.shields.io/badge/ENTER_THE_GALLERY-kylie--69-171321?style=for-the-badge&logo=github&logoColor=F4F0F7" /></a>
 
 </div>
 
@@ -14,25 +14,25 @@
 
 <table>
 <tr>
-<td width="58%" valign="middle">
+<td width="56%" valign="middle">
 
-### ✳ THE DEVELOPER
+### ✳ THE ARTIST
 
 # Hi, I'm Kylie.
 
-A curious learner exploring programming, software development, and the creative side of technology.
+A curious mind exploring the space between technology, creativity, and code.
 
-I like understanding how things work, solving problems, and turning ideas into working projects — one experiment at a time.
+I enjoy learning how things work, experimenting with ideas, and turning what I learn into small things that exist beyond my imagination.
 
-**CURRENT MODE**  
-learn / build / debug / repeat
+**CURRENT EXHIBIT**  
+curiosity / code / continuous learning
 
 </td>
-<td width="42%" align="center">
+<td width="44%" align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/code-art.svg" />
+<img width="100%" src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=900&q=85" />
 
-<sub>01 — A LITTLE LOGIC, A LITTLE IMAGINATION</sub>
+<sub>01 — A STUDY OF THE UNKNOWN</sub>
 
 </td>
 </tr>
@@ -40,26 +40,26 @@ learn / build / debug / repeat
 
 ---
 
-## ✳ THE CODE EXHIBITS
+## ✳ THE EXHIBITION
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/code-art.svg" />
+<img width="100%" src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=85" />
 
-**02 — THE ART OF DEBUGGING**
+**02 — COLOUR IN MOTION**
 
-<sub>Every error is a clue. Every fix teaches something.</sub>
+<sub>Exploring ideas, patterns, and the unexpected.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/gallery-banner.svg" />
+<img width="100%" src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=85" />
 
-**03 — IDEAS INTO INTERFACES**
+**03 — THE CREATIVE PROCESS**
 
-<sub>Building, experimenting, and shaping ideas with code.</sub>
+<sub>Every experiment is a step towards something new.</sub>
 
 </td>
 </tr>
@@ -73,7 +73,7 @@ learn / build / debug / repeat
 
 <img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css,mysql,git,github,vscode,linux&theme=dark" />
 
-<sub>LANGUAGES · WEB · DATABASES · DEVELOPER TOOLS</sub>
+<sub>TOOLS FOR TURNING THOUGHTS INTO THINGS</sub>
 
 </div>
 
@@ -96,14 +96,14 @@ learn / build / debug / repeat
 
 <div align="center">
 
-## ✳ CONTRIBUTION TRACE
+## ✳ RECENT FOOTPRINTS
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kylie-69&bg_color=0B0A10&color=E4DDEA&line=BBA4D1&point=FFFFFF&area=true&hide_border=true&custom_title=LINES%20OF%20CODE%20%2F%20TRACES%20OF%20CREATION" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kylie-69&bg_color=0B0A10&color=E4DDEA&line=BBA4D1&point=FFFFFF&area=true&hide_border=true&custom_title=TRACES%20OF%20CREATION" />
 
 <br/><br/>
 
-*“Great things begin as curious little experiments.”*
+*“Not everything needs to make sense before it becomes something beautiful.”*
 
-<sub>THANKS FOR VISITING MY CORNER OF THE DEVELOPER UNIVERSE ✦</sub>
+<sub>THANK YOU FOR VISITING THIS LITTLE CORNER OF THE INTERNET ✦</sub>
 
 </div>
