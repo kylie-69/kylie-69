@@ -1,76 +1,81 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:171717,45:4A3828,100:C49A54&text=KYLIE-69&fontColor=FFF0D0&fontSize=58&fontAlignY=40&desc=PERSONAL%20WEB%20ARCHIVE%20%2F%2F%20EST.%20UNKNOWN&descAlignY=68&descColor=F4D9A8" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=16&duration=2800&pause=900&color=C49A54&center=true&vCenter=true&width=600&lines=Welcome%2C+internet+traveller.;You+have+entered+the+archive.;Best+viewed+with+curiosity.;Please+sign+the+guestbook...+just+kidding." alt="Retro welcome message" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=210&color=0:101820,55:23395B,100:406E8E&text=KYLIE&fontColor=F4F1EA&fontSize=72&fontAlignY=42&desc=A%20DIGITAL%20PLAYGROUND&descAlignY=72&descSize=16&descColor=CAD7E0" width="100%" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/WEB_VERSION-1.0-FFF0D0?style=flat-square&labelColor=4A3828" />
-<img src="https://img.shields.io/badge/UNDER_CONSTRUCTION-YES-C49A54?style=flat-square&labelColor=4A3828" />
-<img src="https://img.shields.io/badge/COOKIES-ACCEPTED-FFF0D0?style=flat-square&labelColor=4A3828" />
+**CURIOUS BY DEFAULT. BUILDING TO SEE WHAT HAPPENS.**
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=15&duration=2600&pause=900&color=6FA8C9&center=true&vCenter=true&width=520&lines=Ideas+in+progress.;Experiments+over+perfection.;One+more+thing+to+try..." alt="A little rotating note" />
 
 </div>
 
 ---
 
-<div align="center">
+<table>
+<tr>
+<td width="58%" valign="top">
 
-### ✦ YOU ARE VISITOR No. 000069 ✦
+### 01 / THE SPACE
 
-[ HOME ] &nbsp; [ ARCHIVE ] &nbsp; [ LINKS ] &nbsp; [ ABOUT ]
+Not a résumé. Not a finished gallery.
 
-</div>
+Just my little corner of the internet — a place for experiments, code, half-formed ideas, and the occasional happy accident.
 
-## 📼 Welcome to my corner of the old web
+**Currently exploring:** programming, problem-solving, and making things that actually work.
 
-A small internet attic for code, curiosity, experiments, and things worth keeping.
+</td>
+<td width="42%" valign="top">
 
-No algorithm. No rush. Just a page on the internet.
+### 02 / THE VIBE
 
-## 🗂️ The archive
+- MAKE things
+- BREAK things
+- LEARN why
+- REPEAT
 
-| DIRECTORY | CONTENTS |
+**Status:** always tinkering
+
+</td>
+</tr>
+</table>
+
+### 03 / OPEN DRAWERS
+
+| DRAWER | WHAT'S INSIDE |
 |:--|:--|
-| /experiments | Things I'm trying out |
-| /code | Small builds and curious ideas |
-| /notes | Things worth remembering |
-| /future | Files not created yet... |
+| 01 — LAB | Experiments and things I'm testing |
+| 02 — BUILDS | Projects, tools, and little creations |
+| 03 — NOTES | Concepts and ideas worth keeping |
+| 04 — NEXT | The stuff I haven't thought of yet |
 
-## 💾 Tools currently on the desk
+### 04 / THE TOOLBOX
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,java,git,github,linux&theme=light" alt="Tools and technologies" />
+<img src="https://skillicons.dev/icons?i=python,cpp,java,git,github,linux&theme=dark" alt="Technologies" />
 </div>
 
-## 🖥️ Archive activity
+### 05 / THE ACTIVITY
 
 <div align="center">
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=kylie-69&show_icons=true&hide_border=true&bg_color=171717&title_color=E0B66F&text_color=F4E8D2&icon_color=C49A54" alt="GitHub stats" />
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylie-69&layout=compact&hide_border=true&bg_color=171717&title_color=E0B66F&text_color=F4E8D2" alt="Language stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=kylie-69&show_icons=true&hide_border=true&bg_color=101820&title_color=8FC5E3&text_color=E7EDF1&icon_color=6FA8C9" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylie-69&layout=compact&hide_border=true&bg_color=101820&title_color=8FC5E3&text_color=E7EDF1" alt="Most used languages" />
 </div>
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=kylie-69&hide_border=true&background=171717&ring=E0B66F&fire=C49A54&currStreakLabel=E0B66F&sideLabels=F4E8D2&currStreakNum=FFF0D0&sideNums=FFF0D0&dates=BCA98A" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=kylie-69&hide_border=true&background=101820&ring=8FC5E3&fire=6FA8C9&currStreakLabel=8FC5E3&sideLabels=E7EDF1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AAAB5" alt="Contribution streak" />
 </div>
 
 ---
 
 <div align="center">
 
-<pre>
- ______________________________________
-|                                      |
-|  THANK YOU FOR VISITING              |
-|                                      |
-|  [ PREV ]  [ HOME ]  [ NEXT ]        |
-|______________________________________|
-</pre>
+### THAT'S THE WHOLE POINT.
 
-**KEEP THE WEB WEIRD.**
+**Stay curious. Make something. See where it goes.**
 
-<sub>Made of pixels, curiosity, and a little nostalgia.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:171717,50:4A3828,100:C49A54" width="100%" />
+<sub>Designed somewhere between a sketchbook and a command centre.</sub>
 
 </div>
