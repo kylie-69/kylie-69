@@ -1,34 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="480" viewBox="0 0 1400 480">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0f6"/><stop offset=".48" stop-color="#ffd6e7"/><stop offset="1" stop-color="#f7a8c8"/></linearGradient>
- <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9fc5"/><stop offset=".55" stop-color="#f45b98"/><stop offset="1" stop-color="#d93678"/></linearGradient>
- <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="12"/></filter>
- <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#e879a5" opacity=".28"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fffafd"/>
+    <stop offset=".55" stop-color="#fceaf1"/>
+    <stop offset="1" stop-color="#f6dce7"/>
+  </linearGradient>
+  <pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="3" cy="3" r="1" fill="#d99ab3" opacity=".18"/>
+  </pattern>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#d78aa8" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#d78aa8"/>
+    <stop offset="1" stop-color="#d78aa8" stop-opacity="0"/>
+  </linearGradient>
 </defs>
-<rect width="1400" height="480" rx="34" fill="url(#bg)"/>
-<rect width="1400" height="480" rx="34" fill="url(#dots)"/>
-<circle cx="1130" cy="225" r="245" fill="#fff" opacity=".25"/>
-<g fill="#fff" opacity=".72">
- <path d="M920 92c-18-22-52 2-25 28l25 22 25-22c27-26-7-50-25-28Z"/>
- <path d="M1280 350c-13-16-38 1-18 20l18 16 18-16c20-19-5-36-18-20Z"/>
- <path d="M810 320c-11-14-33 1-16 17l16 14 16-14c17-16-5-31-16-17Z"/>
+<rect width="1400" height="420" rx="28" fill="url(#bg)"/>
+<rect width="1400" height="420" rx="28" fill="url(#grain)"/>
+<circle cx="1190" cy="210" r="170" fill="#fff" opacity=".34"/>
+<circle cx="1190" cy="210" r="132" fill="none" stroke="#d99ab3" stroke-width="1.5" opacity=".55"/>
+<circle cx="1190" cy="210" r="108" fill="none" stroke="#d99ab3" stroke-width="1" stroke-dasharray="2 9" opacity=".7"/>
+<path d="M1115 210c24-35 48-35 72 0s48 35 72 0" fill="none" stroke="#d78aa8" stroke-width="2" opacity=".65"/>
+<path d="M1190 132v156M1112 210h156" stroke="#d78aa8" stroke-width="1" opacity=".25"/>
+<path d="M95 300H825" stroke="url(#line)" stroke-width="2"/>
+<text x="94" y="190" fill="#743b55" font-family="Georgia,serif" font-size="88" letter-spacing="3">ARADHANA</text>
+<text x="100" y="244" fill="#b45f82" font-family="Arial,sans-serif" font-size="19" letter-spacing="7">COMPUTER SCIENCE  •  DEVELOPMENT</text>
+<text x="101" y="345" fill="#8e6475" font-family="Georgia,serif" font-size="25" font-style="italic">Curious mind. Thoughtful work. Continuous learning.</text>
+<g fill="#c77998" opacity=".8">
+  <circle cx="1010" cy="93" r="4"/><circle cx="1320" cy="320" r="4"/><circle cx="940" cy="342" r="3"/>
 </g>
-<g transform="translate(1010 48)">
- <ellipse cx="170" cy="370" rx="145" ry="22" fill="#a52c61" opacity=".2" filter="url(#shadow)"/>
- <path d="M170 125C92 45 32 132 62 235c23 80 74 139 108 163 34-24 85-83 108-163 30-103-30-190-108-110Z" fill="url(#pink)" stroke="#d93678" stroke-width="5"/>
- <path d="M165 125C109 44 78 51 72 99c36-15 65 9 93 45Z M175 125c56-81 87-74 93-26-36-15-65 9-93 45Z M170 116c-9-67 14-89 34-57-12 20-22 39-34 57Z" fill="#65ad78"/>
- <g fill="#fff0b8"><ellipse cx="112" cy="190" rx="5" ry="10" transform="rotate(-20 112 190)"/><ellipse cx="173" cy="170" rx="5" ry="10"/><ellipse cx="224" cy="210" rx="5" ry="10" transform="rotate(20 224 210)"/><ellipse cx="87" cy="260" rx="5" ry="10"/><ellipse cx="151" cy="250" rx="5" ry="10"/><ellipse cx="235" cy="275" rx="5" ry="10"/><ellipse cx="120" cy="320" rx="5" ry="10"/><ellipse cx="185" cy="330" rx="5" ry="10"/></g>
- <path d="M112 156c-21 45-18 80 0 116" fill="none" stroke="#fff" stroke-width="10" opacity=".35" stroke-linecap="round"/>
-</g>
-<g transform="translate(820 95)">
- <path d="M0 0c-34-43-84 5-42 43L0 78l42-35C84 5 34-43 0 0Z" fill="#f06da3" opacity=".85"/>
- <path d="M0 0c-34-43-84 5-42 43L0 78l42-35C84 5 34-43 0 0Z" fill="none" stroke="#fff" stroke-width="4"/>
-</g>
-<g transform="translate(1280 110)" fill="#fff" opacity=".9"><path d="M0-25c8 17 16 17 25 25-9 8-17 8-25 25C-8 8-16 8-25 0-16-8-8-8 0-25Z"/></g>
-<text x="92" y="190" fill="#9d2858" font-family="Georgia,serif" font-size="100" font-weight="bold" letter-spacing="4">KYLIE</text>
-<text x="101" y="248" fill="#d94382" font-family="monospace" font-size="20" letter-spacing="8">CODE • CREATE • BLOOM</text>
-<path d="M102 282H720" stroke="#e879a5" stroke-width="3" stroke-linecap="round"/>
-<text x="102" y="342" fill="#8b4565" font-family="Georgia,serif" font-size="29" font-style="italic">A little pink, a lot of curiosity.</text>
-<text x="104" y="405" fill="#b54e7b" font-family="monospace" font-size="14" letter-spacing="5">♡ DREAM • BUILD • REPEAT ♡</text>
-<g fill="#d94382"><circle cx="740" cy="105" r="5"/><circle cx="770" cy="385" r="5"/><circle cx="900" cy="420" r="4"/></g>
+<path d="M1038 104c8-12 16-12 24 0s16 12 24 0" fill="none" stroke="#c77998" stroke-width="2" opacity=".7"/>
 </svg>
