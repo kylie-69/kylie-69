@@ -67,25 +67,7 @@ I enjoy building software, solving problems, and exploring how technology can ma
 
 </div>
 
----
-
-<div align="center">
-
-## 🌸 THINGS I'VE BEEN BUILDING
-
-</div>
-
-| Project | What it does |
-| --- | --- |
-| [♡ Lucy AI](https://github.com/aradhana-bit/lucy) | An AI assistant and workforce platform under development. |
-| [♡ CareerCoach](https://github.com/aradhana-bit/CareerCoach) | A career development workspace designed for college students. |
-| [♡ NOURIQ](https://github.com/aradhana-bit/NOURIQ) | A university cafeteria operations and food-waste management system. |
-| [♡ ClassBerry](https://github.com/aradhana-bit/ClassBerry) | An attendance tracker focused on helping students manage their attendance goals. |
-| [♡ Secure-Connect](https://github.com/aradhana-bit/Secure-Connect) | A secure communication backend with authentication and real-time messaging. |
-| [♡ Mini-Courier-Planner](https://github.com/aradhana-bit/Mini-Courier-Planner) | A Python project exploring routing, graph algorithms, and optimization. |
-| [♡ Hack Computer Architecture](https://github.com/aradhana-bit/hack-computer-architecture) | A computer architecture project using HDL, Hack assembly, and Python. |
-
----
+--
 
 <div align="center">
 
