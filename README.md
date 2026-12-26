@@ -1,12 +1,13 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/gallery-banner.svg" />
+<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/gallery-banner.svg" alt="Kylie strawberry garden banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=14&duration=2800&pause=900&color=D8C7E8&center=true&vCenter=true&width=520&lines=Somewhere+between+logic+and+imagination.;Making+space+for+curiosity.;Learning.+Creating.+Becoming." />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=14&duration=2800&pause=900&color=A52C4E&center=true&vCenter=true&width=540&lines=Growing+ideas%2C+one+commit+at+a+time.;Curious+mind.+Builder+at+heart.;Learning.+Creating.+Becoming." />
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/kylie-69"><img src="https://img.shields.io/badge/ENTER_THE_GALLERY-kylie--69-171321?style=for-the-badge&logo=github&logoColor=F4F0F7" /></a>
+<a href="https://github.com/kylie-69"><img src="https://img.shields.io/badge/GITHUB-8B1E3F?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/kylie-69?tab=repositories"><img src="https://img.shields.io/badge/MY%20PROJECTS-CF5572?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
 
@@ -14,25 +15,27 @@
 
 <table>
 <tr>
-<td width="56%" valign="middle">
+<td width="58%" valign="top">
 
-### ✳ THE ARTIST
+### 🍓 A LITTLE ABOUT ME
 
-# Hi, I'm Kylie.
+# Hey, I'm Kylie!
 
-A curious mind exploring the space between technology, creativity, and code.
+I'm a curious developer exploring the space between **technology, creativity, and problem-solving**.
 
-I enjoy learning how things work, experimenting with ideas, and turning what I learn into small things that exist beyond my imagination.
+I like learning by building, experimenting with new ideas, and making useful things one step at a time.
 
-**CURRENT EXHIBIT**  
-curiosity / code / continuous learning
+- 🌱 Currently growing my skills in programming and software development.
+- 💻 Interested in Python, web development, and problem-solving.
+- ✨ I enjoy turning small ideas into real projects.
+- 🍓 This profile is my little corner of the internet.
 
 </td>
-<td width="44%" align="center">
+<td width="42%" align="center">
 
-<img width="100%" src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=900&q=85" />
+<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/strawberry-garden.svg" alt="Strawberry pixel garden" />
 
-<sub>01 — A STUDY OF THE UNKNOWN</sub>
+<sub>GROW A LITTLE EVERY DAY</sub>
 
 </td>
 </tr>
@@ -40,26 +43,36 @@ curiosity / code / continuous learning
 
 ---
 
-## ✳ THE EXHIBITION
+## 🍰 THE TOOLBOX
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css,mysql,git,github,vscode,linux&theme=light" />
+
+</div>
+
+---
+
+## 🍓 LITTLE THINGS I'VE BUILT
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img width="100%" src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=85" />
+### 🎨 Doodle Lab
 
-**02 — COLOUR IN MOTION**
+A cozy browser-based drawing space to sketch, experiment, and create.
 
-<sub>Exploring ideas, patterns, and the unexpected.</sub>
+[Open the project](https://github.com/kylie-69/doodle-lab) · [Live demo](https://kylie-69.github.io/doodle-lab/)
 
 </td>
 <td width="50%" valign="top">
 
-<img width="100%" src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=85" />
+### 🌐 Internet 1999
 
-**03 — THE CREATIVE PROCESS**
+A nostalgic web experiment inspired by the early internet.
 
-<sub>Every experiment is a step towards something new.</sub>
+[Explore the repository](https://github.com/kylie-69/internet-1999)
 
 </td>
 </tr>
@@ -67,28 +80,22 @@ curiosity / code / continuous learning
 
 ---
 
-<div align="center">
-
-## ✳ THE TOOLBOX
-
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css,mysql,git,github,vscode,linux&theme=dark" />
-
-<sub>TOOLS FOR TURNING THOUGHTS INTO THINGS</sub>
-
-</div>
-
----
-
-## ✳ THE DIGITAL CANVAS
+## 🌷 GITHUB GARDEN
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kylie-69&show_icons=true&hide_border=true&bg_color=0B0A10&title_color=D8C7E8&text_color=E4DDEA&icon_color=BBA4D1" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylie-69&layout=compact&hide_border=true&bg_color=0B0A10&title_color=D8C7E8&text_color=E4DDEA" />
+<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/strawberry-garden.svg" alt="Decorative strawberry commit garden" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kylie-69&show_icons=true&hide_border=true&bg_color=FFF8F4&title_color=8B1E3F&text_color=704653&icon_color=CF5572" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylie-69&layout=compact&hide_border=true&bg_color=FFF8F4&title_color=8B1E3F&text_color=704653" />
 
 <br/><br/>
 
-<img width="72%" src="https://github-readme-streak-stats.herokuapp.com?user=kylie-69&hide_border=true&background=0B0A10&ring=BBA4D1&fire=D8C7E8&currStreakLabel=D8C7E8&sideLabels=E4DDEA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B91A4" />
+<img width="75%" src="https://streak-stats.demolab.com?user=kylie-69&hide_border=true&background=FFF8F4&ring=CF5572&fire=A52C4E&currStreakLabel=8B1E3F&sideLabels=704653&currStreakNum=8B1E3F&sideNums=8B1E3F&dates=A15A6C" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kylie-69&bg_color=FFF8F4&color=704653&line=CF5572&point=A52C4E&area=true&hide_border=true&custom_title=MY%20GROWING%20TRAIL" />
 
 </div>
 
@@ -96,14 +103,10 @@ curiosity / code / continuous learning
 
 <div align="center">
 
-## ✳ RECENT FOOTPRINTS
+### Thanks for stopping by! 🍓
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kylie-69&bg_color=0B0A10&color=E4DDEA&line=BBA4D1&point=FFFFFF&area=true&hide_border=true&custom_title=TRACES%20OF%20CREATION" />
+*Keep growing, keep creating, and let the little things bloom.*
 
-<br/><br/>
-
-*“Not everything needs to make sense before it becomes something beautiful.”*
-
-<sub>THANK YOU FOR VISITING THIS LITTLE CORNER OF THE INTERNET ✦</sub>
+<sub>MADE WITH CURIOSITY & A LITTLE EXTRA STRAWBERRY</sub>
 
 </div>
