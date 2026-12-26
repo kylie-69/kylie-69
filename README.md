@@ -24,6 +24,14 @@ A curious mind with an interest in technology, software, and creative problem-so
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,vscode&theme=light" alt="MySQL, MongoDB, Git and VS Code" />
 
+## Contribution Snake
+
+<div align="center">
+
+![Contribution snake animation](https://raw.githubusercontent.com/kylie-69/kylie-69/output/github-contribution-grid-snake.svg)
+
+</div>
+
 ---
 
 <div align="center">
