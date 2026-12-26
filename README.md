@@ -1,50 +1,53 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/gallery-banner.svg" alt="Blush minimalist developer banner" />
+<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/gallery-banner.svg" alt="Kylie — Software Development" />
+
+<br />
+
+**Curious by nature · Building with purpose · Always learning**
 
 </div>
 
 ---
 
-## About
+<h2 align="center">A LITTLE ABOUT ME</h2>
 
-<div align="center">
+<p align="center">
+  Exploring technology, creating with code, and turning thoughtful ideas into useful digital experiences.
+</p>
 
-I enjoy exploring technology, building with code, and turning thoughtful ideas into useful digital experiences.
+<br />
 
-</div>
+<h2 align="center">TECH STACK</h2>
 
-## Technical Skills
+<p align="center">
+  <sub><b>01&nbsp; / &nbsp;LANGUAGES</b></sub>
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" height="40" alt="Python, Java, JavaScript, HTML and CSS" />
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <strong>Languages</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=light" height="42" alt="Python, Java, JavaScript, HTML and CSS" />
-    </td>
-    <td align="center" width="33%">
-      <strong>Frameworks & Development</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind&theme=light" height="42" alt="React, Node.js, Express and Tailwind CSS" />
-    </td>
-    <td align="center" width="33%">
-      <strong>Databases & Tools</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,vscode&theme=light" height="42" alt="MySQL, MongoDB, Git and VS Code" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <sub><b>02&nbsp; / &nbsp;FRAMEWORKS & DEVELOPMENT</b></sub>
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind&theme=dark" height="40" alt="React, Node.js, Express and Tailwind CSS" />
+</p>
 
-## Contribution Snake
-
-<div align="center">
-
-![Contribution snake animation](https://raw.githubusercontent.com/kylie-69/kylie-69/output/github-contribution-grid-snake.svg)
-
-</div>
+<p align="center">
+  <sub><b>03&nbsp; / &nbsp;DATABASES & TOOLS</b></sub>
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,vscode&theme=dark" height="40" alt="MySQL, MongoDB, Git and VS Code" />
+</p>
 
 ---
 
+<h2 align="center">CONTRIBUTION SNAKE</h2>
+
 <div align="center">
 
-*Thoughtful ideas. Meaningful code.*
+<img src="https://raw.githubusercontent.com/kylie-69/kylie-69/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation" />
+
+<br /><br />
+
+<sub><i>Thoughtful ideas. Meaningful code.</i></sub>
 
 </div>
