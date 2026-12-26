@@ -1,41 +1,43 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/gallery-banner.svg" alt="Kylie strawberry garden banner" />
+<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/gallery-banner.svg" alt="Kylie's pink girly coding banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=14&duration=2800&pause=900&color=A52C4E&center=true&vCenter=true&width=540&lines=Growing+ideas%2C+one+commit+at+a+time.;Curious+mind.+Builder+at+heart.;Learning.+Creating.+Becoming." />
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=17&duration=2600&pause=850&color=E75480&center=true&vCenter=true&width=600&lines=♡+a+little+pink%2C+a+lot+of+curiosity+♡;dreaming+in+pink%2C+building+in+code;creating+pretty+things+that+work." />
 
 <br/>
 
-<a href="https://github.com/kylie-69"><img src="https://img.shields.io/badge/GITHUB-8B1E3F?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://github.com/kylie-69?tab=repositories"><img src="https://img.shields.io/badge/MY%20PROJECTS-CF5572?style=for-the-badge&logo=github&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/♡%20MY%20GITHUB-FF69A6?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/♡%20MY%20PROJECTS-F4A6C1?style=for-the-badge&logo=github&logoColor=8B3154" />
 
 </div>
 
 ---
 
+<div align="center">
+
+## ♡ HELLO, LOVELY!
+
+### I'm Kylie 🌷
+
+A curious developer who loves **technology, creativity, and turning little ideas into real things**.
+
+</div>
+
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="top">
 
-### 🍓 A LITTLE ABOUT ME
-
-# Hey, I'm Kylie!
-
-I'm a curious developer exploring the space between **technology, creativity, and problem-solving**.
-
-I like learning by building, experimenting with new ideas, and making useful things one step at a time.
-
-- 🌱 Currently growing my skills in programming and software development.
-- 💻 Interested in Python, web development, and problem-solving.
-- ✨ I enjoy turning small ideas into real projects.
-- 🍓 This profile is my little corner of the internet.
+- 🎀 Learning, experimenting, and building one day at a time.
+- 💗 Exploring Python, web development, and problem-solving.
+- ✨ I love projects with personality and purpose.
+- 🌸 Currently growing my developer skills.
 
 </td>
-<td width="42%" align="center">
+<td width="40%" align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/strawberry-garden.svg" alt="Strawberry pixel garden" />
+<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/strawberry-garden.svg" alt="Pink strawberry pixel art" />
 
-<sub>GROW A LITTLE EVERY DAY</sub>
+<sub>♡ LITTLE STEPS, BIG DREAMS ♡</sub>
 
 </td>
 </tr>
@@ -43,9 +45,9 @@ I like learning by building, experimenting with new ideas, and making useful thi
 
 ---
 
-## 🍰 THE TOOLBOX
-
 <div align="center">
+
+## 🎀 MY PRETTY LITTLE TOOLBOX
 
 <img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css,mysql,git,github,vscode,linux&theme=light" />
 
@@ -53,26 +55,32 @@ I like learning by building, experimenting with new ideas, and making useful thi
 
 ---
 
-## 🍓 LITTLE THINGS I'VE BUILT
+<div align="center">
+
+## 🌷 THINGS I'VE MADE
+
+</div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ### 🎨 Doodle Lab
 
 A cozy browser-based drawing space to sketch, experiment, and create.
 
-[Open the project](https://github.com/kylie-69/doodle-lab) · [Live demo](https://kylie-69.github.io/doodle-lab/)
+[♡ Explore project](https://github.com/kylie-69/doodle-lab)
+
+[♡ Live demo](https://kylie-69.github.io/doodle-lab/)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ### 🌐 Internet 1999
 
 A nostalgic web experiment inspired by the early internet.
 
-[Explore the repository](https://github.com/kylie-69/internet-1999)
+[♡ Explore repository](https://github.com/kylie-69/internet-1999)
 
 </td>
 </tr>
@@ -80,22 +88,20 @@ A nostalgic web experiment inspired by the early internet.
 
 ---
 
-## 🌷 GITHUB GARDEN
-
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/strawberry-garden.svg" alt="Decorative strawberry commit garden" />
+## 💗 MY GITHUB GARDEN
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kylie-69&show_icons=true&hide_border=true&bg_color=FFF8F4&title_color=8B1E3F&text_color=704653&icon_color=CF5572" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylie-69&layout=compact&hide_border=true&bg_color=FFF8F4&title_color=8B1E3F&text_color=704653" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=kylie-69&hide_border=true&background=FFF8F4&ring=CF5572&fire=A52C4E&currStreakLabel=8B1E3F&sideLabels=704653&currStreakNum=8B1E3F&sideNums=8B1E3F&dates=A15A6C" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kylie-69&show_icons=true&hide_border=true&bg_color=FFF0F5&title_color=E75480&text_color=8B4565&icon_color=FF69A6&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylie-69&layout=compact&hide_border=true&bg_color=FFF0F5&title_color=E75480&text_color=8B4565" />
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kylie-69&bg_color=FFF8F4&color=704653&line=CF5572&point=A52C4E&area=true&hide_border=true&custom_title=MY%20GROWING%20TRAIL" />
+<img width="75%" src="https://streak-stats.demolab.com?user=kylie-69&hide_border=true&background=FFF0F5&ring=FF69A6&fire=E75480&currStreakLabel=E75480&sideLabels=8B4565&currStreakNum=E75480&sideNums=8B4565&dates=C77A98" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kylie-69&bg_color=FFF0F5&color=8B4565&line=FF69A6&point=E75480&area=true&area_color=F8BBD0&hide_border=true&custom_title=♡%20MY%20PINK%20COMMIT%20DIARY%20♡" />
 
 </div>
 
@@ -103,10 +109,10 @@ A nostalgic web experiment inspired by the early internet.
 
 <div align="center">
 
-### Thanks for stopping by! 🍓
+### Thanks for visiting my little corner! 🎀
 
-*Keep growing, keep creating, and let the little things bloom.*
+*Stay soft, stay curious, and keep creating pretty things.*
 
-<sub>MADE WITH CURIOSITY & A LITTLE EXTRA STRAWBERRY</sub>
+<img src="https://img.shields.io/badge/made%20with-♡%20and%20a%20little%20pink-FF69A6?style=flat-square" />
 
 </div>
