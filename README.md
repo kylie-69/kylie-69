@@ -8,19 +8,7 @@
 
 ## About
 
-**B.Tech Computer Science & Engineering Student**
-
-I enjoy creating software, solving problems, and exploring how technology can be applied to real-world challenges. My areas of interest include **Data Science, Artificial Intelligence, and Software Engineering**.
-
-## What I'm Learning
-
-- Data Structures and Algorithms
-- Database Management Systems
-- Python and Java
-- Web Development
-- Computer Architecture
-
-I’m focused on building strong fundamentals through consistent practice, curiosity, and hands-on development.
+A curious mind with an interest in technology, software, and creative problem-solving. I enjoy exploring ideas, learning new tools, and turning concepts into practical digital experiences.
 
 ## Technical Skills
 
@@ -36,17 +24,10 @@ I’m focused on building strong fundamentals through consistent practice, curio
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,vscode&theme=light" alt="MySQL, MongoDB, Git and VS Code" />
 
-## Current Focus
-
-- Strengthening problem-solving and DSA fundamentals.
-- Improving Python and database skills.
-- Developing and refining full-stack applications.
-- Exploring Data Science and AI through practical learning.
-
 ---
 
 <div align="center">
 
-*Learning consistently. Building thoughtfully.*
+*Thoughtful ideas. Meaningful code.*
 
 </div>
