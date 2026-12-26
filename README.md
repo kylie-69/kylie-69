@@ -1,13 +1,14 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/gallery-banner.svg" alt="Kylie's pink girly coding banner" />
+<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/gallery-banner.svg" alt="Pink coding banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=17&duration=2600&pause=850&color=E75480&center=true&vCenter=true&width=600&lines=♡+a+little+pink%2C+a+lot+of+curiosity+♡;dreaming+in+pink%2C+building+in+code;creating+pretty+things+that+work." />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3000&pause=1000&color=E75480&center=true&vCenter=true&width=700&lines=B.Tech+Computer+Science+Student;Aspiring+Data+Scientist;Developer+%7C+Problem+Solver;Learning%2C+Building%2C+Growing+♡" />
 
-<br/>
-
-<img src="https://img.shields.io/badge/♡%20MY%20GITHUB-FF69A6?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/♡%20MY%20PROJECTS-F4A6C1?style=for-the-badge&logo=github&logoColor=8B3154" />
+<p>
+  <a href="https://www.linkedin.com/in/aradhana-dev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-E75480?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/o3Co4vMh0R/"><img src="https://img.shields.io/badge/LeetCode-Practice-F4A6C1?style=for-the-badge&logo=leetcode&logoColor=8B3154" /></a>
+  <a href="https://github.com/aradhana-bit"><img src="https://img.shields.io/badge/Main%20GitHub-aradhana--bit-FF69A6?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
 </div>
 
@@ -15,29 +16,32 @@
 
 <div align="center">
 
-## ♡ HELLO, LOVELY!
+## ♡ HELLO, I'M ARADHANA!
 
-### I'm Kylie 🌷
+**B.Tech Computer Science & Engineering Student | Aspiring Data Scientist**
 
-A curious developer who loves **technology, creativity, and turning little ideas into real things**.
+I enjoy building software, solving problems, and exploring how technology can make everyday work better. I'm interested in **Data Science, Artificial Intelligence, and Software Development** — learning the fundamentals and turning ideas into practical projects.
 
 </div>
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="62%" valign="top">
 
-- 🎀 Learning, experimenting, and building one day at a time.
-- 💗 Exploring Python, web development, and problem-solving.
-- ✨ I love projects with personality and purpose.
-- 🌸 Currently growing my developer skills.
+### 🎀 A LITTLE ABOUT ME
+
+- 🌷 B.Tech student in Computer Science and Engineering.
+- 💗 Interested in Data Science, AI, and Software Engineering.
+- ✨ Currently learning DSA, DBMS, Python, Web Development, and Computer Architecture.
+- 🧁 I learn by building practical projects, experimenting, and improving.
+- 🎯 Long-term goal: become a skilled Data Scientist with strong software engineering foundations.
 
 </td>
-<td width="40%" align="center">
+<td width="38%" align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/strawberry-garden.svg" alt="Pink strawberry pixel art" />
+<img width="100%" src="https://raw.githubusercontent.com/kylie-69/kylie-69/main/strawberry-garden.svg" alt="Pink pixel strawberry garden" />
 
-<sub>♡ LITTLE STEPS, BIG DREAMS ♡</sub>
+<sub>♡ LEARN • BUILD • BLOOM ♡</sub>
 
 </td>
 </tr>
@@ -47,9 +51,19 @@ A curious developer who loves **technology, creativity, and turning little ideas
 
 <div align="center">
 
-## 🎀 MY PRETTY LITTLE TOOLBOX
+## 💗 MY TECH TOOLBOX
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css,mysql,git,github,vscode,linux&theme=light" />
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=light" />
+
+**Frameworks & Development**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind&theme=light" />
+
+**Databases & Tools**
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode&theme=light" />
 
 </div>
 
@@ -57,40 +71,38 @@ A curious developer who loves **technology, creativity, and turning little ideas
 
 <div align="center">
 
-## 🌷 THINGS I'VE MADE
+## 🌸 THINGS I'VE BEEN BUILDING
 
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-
-### 🎨 Doodle Lab
-
-A cozy browser-based drawing space to sketch, experiment, and create.
-
-[♡ Explore project](https://github.com/kylie-69/doodle-lab)
-
-[♡ Live demo](https://kylie-69.github.io/doodle-lab/)
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### 🌐 Internet 1999
-
-A nostalgic web experiment inspired by the early internet.
-
-[♡ Explore repository](https://github.com/kylie-69/internet-1999)
-
-</td>
-</tr>
-</table>
+| Project | What it does |
+| --- | --- |
+| [♡ Lucy AI](https://github.com/aradhana-bit/lucy) | An AI assistant and workforce platform under development. |
+| [♡ CareerCoach](https://github.com/aradhana-bit/CareerCoach) | A career development workspace designed for college students. |
+| [♡ NOURIQ](https://github.com/aradhana-bit/NOURIQ) | A university cafeteria operations and food-waste management system. |
+| [♡ ClassBerry](https://github.com/aradhana-bit/ClassBerry) | An attendance tracker focused on helping students manage their attendance goals. |
+| [♡ Secure-Connect](https://github.com/aradhana-bit/Secure-Connect) | A secure communication backend with authentication and real-time messaging. |
+| [♡ Mini-Courier-Planner](https://github.com/aradhana-bit/Mini-Courier-Planner) | A Python project exploring routing, graph algorithms, and optimization. |
+| [♡ Hack Computer Architecture](https://github.com/aradhana-bit/hack-computer-architecture) | A computer architecture project using HDL, Hack assembly, and Python. |
 
 ---
 
 <div align="center">
 
-## 💗 MY GITHUB GARDEN
+## 🎀 WHAT I'M FOCUSING ON
+
+♡ Strengthening problem-solving and DSA fundamentals.  
+♡ Improving Python and database skills.  
+♡ Building and refining full-stack applications.  
+♡ Exploring Data Science and AI through practical work.
+
+</div>
+
+---
+
+<div align="center">
+
+## 🍓 MY GITHUB GARDEN
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=kylie-69&show_icons=true&hide_border=true&bg_color=FFF0F5&title_color=E75480&text_color=8B4565&icon_color=FF69A6&rank_icon=github" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylie-69&layout=compact&hide_border=true&bg_color=FFF0F5&title_color=E75480&text_color=8B4565" />
@@ -109,9 +121,9 @@ A nostalgic web experiment inspired by the early internet.
 
 <div align="center">
 
-### Thanks for visiting my little corner! 🎀
+### ♡ A little progress every day adds up.
 
-*Stay soft, stay curious, and keep creating pretty things.*
+*Stay curious, keep building, and let your ideas bloom.* 🌷
 
 <img src="https://img.shields.io/badge/made%20with-♡%20and%20a%20little%20pink-FF69A6?style=flat-square" />
 
