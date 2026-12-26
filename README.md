@@ -24,6 +24,12 @@ A curious mind with an interest in technology, software, and creative problem-so
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,vscode&theme=light" alt="MySQL, MongoDB, Git and VS Code" />
 
+## Kylie Studio
+
+A small interactive corner with a live clock, custom cursor, loading animation, hidden easter egg, and a themed 404 page.
+
+[Open Kylie Studio](https://kylie-69.github.io/kylie-69/)
+
 ## Contribution Snake
 
 <div align="center">
