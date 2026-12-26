@@ -16,7 +16,7 @@
 
 <div align="center">
 
-## ♡ HELLO, I'M ARADHANA!
+## ABOUT ME
 
 **B.Tech Computer Science & Engineering Student | Aspiring Data Scientist**
 
@@ -28,13 +28,13 @@ I enjoy building software, solving problems, and exploring how technology can ma
 <tr>
 <td width="62%" valign="top">
 
-### 🎀 A LITTLE ABOUT ME
+### PROFILE
 
-- 🌷 B.Tech student in Computer Science and Engineering.
-- 💗 Interested in Data Science, AI, and Software Engineering.
-- ✨ Currently learning DSA, DBMS, Python, Web Development, and Computer Architecture.
-- 🧁 I learn by building practical projects, experimenting, and improving.
-- 🎯 Long-term goal: become a skilled Data Scientist with strong software engineering foundations.
+- B.Tech student in Computer Science and Engineering.
+- Interested in Data Science, Artificial Intelligence, and Software Engineering.
+- Currently strengthening skills in DSA, DBMS, Python, Web Development, and Computer Architecture.
+- Focused on learning through practical development and continuous improvement.
+- Career goal: Data Scientist with strong software engineering foundations.
 
 </td>
 <td width="38%" align="center">
@@ -51,7 +51,7 @@ I enjoy building software, solving problems, and exploring how technology can ma
 
 <div align="center">
 
-## 💗 MY TECH TOOLBOX
+## TECHNICAL SKILLS
 
 **Languages**
 
@@ -71,31 +71,12 @@ I enjoy building software, solving problems, and exploring how technology can ma
 
 <div align="center">
 
-## 🎀 WHAT I'M FOCUSING ON
+## CURRENT FOCUS
 
-♡ Strengthening problem-solving and DSA fundamentals.  
-♡ Improving Python and database skills.  
-♡ Building and refining full-stack applications.  
-♡ Exploring Data Science and AI through practical work.
-
-</div>
-
----
-
-<div align="center">
-
-## 🍓 MY GITHUB GARDEN
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kylie-69&show_icons=true&hide_border=true&bg_color=FFF0F5&title_color=E75480&text_color=8B4565&icon_color=FF69A6&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylie-69&layout=compact&hide_border=true&bg_color=FFF0F5&title_color=E75480&text_color=8B4565" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=kylie-69&hide_border=true&background=FFF0F5&ring=FF69A6&fire=E75480&currStreakLabel=E75480&sideLabels=8B4565&currStreakNum=E75480&sideNums=8B4565&dates=C77A98" />
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kylie-69&bg_color=FFF0F5&color=8B4565&line=FF69A6&point=E75480&area=true&area_color=F8BBD0&hide_border=true&custom_title=♡%20MY%20PINK%20COMMIT%20DIARY%20♡" />
+Strengthening problem-solving and DSA fundamentals.  
+Improving Python and database skills.  
+Building and refining full-stack applications.  
+Exploring Data Science and AI through practical work.
 
 </div>
 
@@ -103,10 +84,6 @@ I enjoy building software, solving problems, and exploring how technology can ma
 
 <div align="center">
 
-### ♡ A little progress every day adds up.
-
-*Stay curious, keep building, and let your ideas bloom.* 🌷
-
-<img src="https://img.shields.io/badge/made%20with-♡%20and%20a%20little%20pink-FF69A6?style=flat-square" />
+### Learning consistently. Building thoughtfully. Growing every day.
 
 </div>
