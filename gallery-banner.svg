@@ -23,8 +23,8 @@
 <path d="M1190 132v156M1112 210h156" stroke="#d78aa8" stroke-width="1" opacity=".25"/>
 <path d="M95 300H825" stroke="url(#line)" stroke-width="2"/>
 <text x="94" y="190" fill="#743b55" font-family="Georgia,serif" font-size="88" letter-spacing="3">ARADHANA</text>
-<text x="100" y="244" fill="#b45f82" font-family="Arial,sans-serif" font-size="19" letter-spacing="7">COMPUTER SCIENCE  •  DEVELOPMENT</text>
-<text x="101" y="345" fill="#8e6475" font-family="Georgia,serif" font-size="25" font-style="italic">Curious mind. Thoughtful work. Continuous learning.</text>
+<text x="100" y="244" fill="#b45f82" font-family="Arial,sans-serif" font-size="19" letter-spacing="7">SOFTWARE DEVELOPMENT</text>
+<text x="101" y="345" fill="#8e6475" font-family="Georgia,serif" font-size="25" font-style="italic">Thoughtful ideas. Meaningful code.</text>
 <g fill="#c77998" opacity=".8">
   <circle cx="1010" cy="93" r="4"/><circle cx="1320" cy="320" r="4"/><circle cx="940" cy="342" r="3"/>
 </g>
